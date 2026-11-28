@@ -1,4 +1,4 @@
 # AdMob App ID ve Rewarded ID alindiktan sonra:
 #   python Mare-Igne/tool/set_admob_ids.py --app-id "ca-app-pub-XXXX~YYYY" --rewarded-id "ca-app-pub-XXXX/ZZZZ"
 # komutu bu dosyayi gercek pub-XXXXXXXXXXXXXXXX kimligiyle otomatik guncelleyecektir.
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-3594541290270935, DIRECT, f08c47fec0942fa0
